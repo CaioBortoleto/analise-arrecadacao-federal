@@ -1,0 +1,16 @@
+# Banco gerado pelo ETL (recrie com: python src/etl.py)
+data/*.db
+
+# Power BI
+*.pbix.bak
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db
